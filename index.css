@@ -1,0 +1,19 @@
+.title {
+    font-size: 5vh;
+    font-weight: bold;
+    text-align: center;
+}
+body {
+    background-color: gray;
+}
+
+.container {
+    background-color: gray;
+}
+* {
+   font-family: sans-serif;
+}
+img {
+    display: block;
+    width: 100%;
+}
